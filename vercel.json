@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/sitemap.aspx",
+      "destination": "/sitemap.aspx.html"
+    },
+    {
+      "source": "/default.aspx",
+      "destination": "/default.aspx.html"
+    },
+    {
+      "source": "/contactus.aspx",
+      "destination": "/contactus.aspx.html"
+    },
+    {
+      "source": "/aboutus.aspx",
+      "destination": "/aboutus.aspx.html"
+    }
+  ]
+}
